@@ -1,0 +1,20 @@
+{
+  "name": "claude-free-models",
+  "owner": { "name": "monkeyvedder", "url": "https://github.com/monkeyvedder" },
+  "description": "Free LLMs (NVIDIA, OpenRouter, Groq, Gemini…) on demand inside Claude Code.",
+  "plugins": [
+    {
+      "name": "freellm",
+      "displayName": "Free models",
+      "source": "./",
+      "description": "Query free LLMs (Nemotron, Kimi, GLM, OpenRouter :free…) from Claude Code, always the newest version of each family.",
+      "version": "1.0.0",
+      "author": { "name": "monkeyvedder", "url": "https://github.com/monkeyvedder" },
+      "homepage": "https://github.com/monkeyvedder/claude-free-models",
+      "repository": "https://github.com/monkeyvedder/claude-free-models",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": ["free-models", "llm", "nvidia", "nemotron", "openrouter", "kimi", "glm", "groq", "gemini"]
+    }
+  ]
+}
